@@ -256,3 +256,6 @@ textarea{min-height:100px;resize:vertical}
 }
 @media screen and (min-width:761px){.topbar .controls{flex-wrap:nowrap}.topbar select{width:auto;min-width:230px}}
 .papel{margin:0 0 12px}.papel b{display:block;font-family:var(--display);font-size:17px}
+.linkbox{border-left:4px solid var(--faixa)}
+.linkbox input{width:100%;font:inherit;font-size:.9rem;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--concreto);color:var(--ink)}
+.login input[readonly]{background:var(--concreto);color:var(--muted,#5b6560)}
