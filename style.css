@@ -62,3 +62,8 @@ svg{width:22px;height:22px;flex-shrink:0}
 @media print{.tabbar,.sheet,.m-only{display:none!important}}
 .sidebar nav button{text-align:left}
 @media screen and (max-width:760px){.stack-table td:has(details[open]){display:block;text-align:left}.stack-table td:has(details[open])::before{display:block;margin-bottom:4px}}
+.trilha{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;counter-reset:t}
+.trilha li{counter-increment:t;font-size:12.5px;padding:5px 10px;border-radius:20px;background:var(--paper);color:var(--muted);border:1px solid var(--line)}
+.trilha li::before{content:counter(t) ". "}
+.trilha li.feito{background:var(--light);color:#176357;border-color:transparent}
+.trilha li.agora{background:var(--teal);color:#fff;border-color:transparent;font-weight:600}

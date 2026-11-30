@@ -1,6 +1,6 @@
 // AD Ação — service worker. Guarda apenas a casca do app (HTML, CSS, JS e ícones).
 // Dados e anexos nunca passam pelo cache: vêm sempre do Supabase, com login.
-const VERSION='ad-acao-shell-202611300712';
+const VERSION='ad-acao-shell-202611300718';
 const BASE=new URL('./',self.location).pathname;
 const SHELL=['','app.js','style.css','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'].map(p=>BASE+p);
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
