@@ -67,3 +67,6 @@ svg{width:22px;height:22px;flex-shrink:0}
 .trilha li::before{content:counter(t) ". "}
 .trilha li.feito{background:var(--light);color:#176357;border-color:transparent}
 .trilha li.agora{background:var(--teal);color:#fff;border-color:transparent;font-weight:600}
+.icon-btn.bell{position:relative}
+.icon-btn.bell .badge{position:absolute;top:-4px;right:-4px;background:#c2412d;color:#fff;border-radius:10px;font-size:11px;padding:1px 6px;line-height:16px}
+.note.unread{border-left:4px solid var(--teal)}
